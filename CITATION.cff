@@ -2,6 +2,14 @@ cff-version: 1.2.0
 message: "Please cite this software if you use the accompanying mechanized proofs."
 title: "Rocq artifact for A Trace-Based Proof Interface for Mechanizing Across-Execution-Time Reasoning in Algorithmic Proofs"
 type: software
+version: "1.0.0"
+license: MIT
+abstract: >-
+  Mechanized proofs of a trace-based interface for reasoning about terminating
+  executions of sequential programs. The artifact includes the DFS, BFS and
+  Dijkstra case studies, a checker for the main results, and a reproduction
+  script for Table 1. The MIT license covers the original contributions.
+  See NOTICES.md for the included libraries.
 authors:
   - given-names: Kan
     family-names: Liu

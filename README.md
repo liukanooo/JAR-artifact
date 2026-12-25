@@ -61,4 +61,6 @@ Run `python verify.py --count-only` (or `python3 verify.py --count-only`). This 
 
 The 51 library dependencies and the inspection file `Review.v` are outside the table. In particular, `graph_lib/examples/tarjan.v` provides definitions used by `DFS_tree.v`.
 
-See [NOTICES.md](NOTICES.md) for the included libraries and [CITATION.cff](CITATION.cff) for citation metadata.
+The original contributions are available under the [MIT license](LICENSE).
+See [NOTICES.md](NOTICES.md) for the included libraries and
+[CITATION.cff](CITATION.cff) for citation metadata.
