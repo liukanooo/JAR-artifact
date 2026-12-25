@@ -27,7 +27,7 @@ python3 verify.py
 The script checks the source counts, determines the local dependency order with `coqdep`, rebuilds the sources with `coqc`, and runs `coqchk` on all 31 modules counted in Table 1 and their dependencies. It then compiles [Review.v](Review.v) to report theorem types and assumptions. A successful run exits with status 0 and prints **Verification passed**.
 
 - `.build/sources.txt` lists the 82 source files in compilation order.
-- `.build/assumptions.txt` records the output of `Check` and `Print Assumptions`. Inspect this file to distinguish results closed under the global context from those using classical logic.
+- `.build/assumptions.txt` records the output of `Check` and `Print Assumptions`. Each theorem type is followed by its assumptions. Of 27 results checked with Coq 8.20.1, 9 are closed under the global context and 18 report only `Classical_Prop.classic`.
 - [_CoqProject](_CoqProject) contains the logical load paths. To inspect a proof interactively, open this repository as the editor workspace after building.
 
 ## Where to look
