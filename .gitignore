@@ -1,0 +1,13 @@
+*.vo
+*.vos
+*.vok
+*.glob
+*.aux
+*.cache
+*.timing
+.build/
+__pycache__/
+.vscode/
+.idea/
+.DS_Store
+*~

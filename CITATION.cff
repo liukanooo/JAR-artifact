@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use the accompanying mechanized proofs."
+title: "Rocq artifact for A Trace-Based Proof Interface for Mechanizing Across-Execution-Time Reasoning in Algorithmic Proofs"
+type: software
+authors:
+  - given-names: Kan
+    family-names: Liu
+    affiliation: Shanghai Jiao Tong University
+  - given-names: Chengxi
+    family-names: Yang
+    affiliation: "University of California, Berkeley"
+  - given-names: Qinxiang
+    family-names: Cao
+    affiliation: Shanghai Jiao Tong University
+repository-code: "https://github.com/liukanooo/JAR-artifact"
+keywords:
+  - Rocq
+  - Coq
+  - Hoare logic
+  - graph algorithms
+  - formal verification

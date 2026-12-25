@@ -1,0 +1,8 @@
+* text=auto
+*.v -text
+_CoqProject -text
+**/LICENSE -text
+*.cmd text eol=crlf
+*.py text eol=lf
+*.md text eol=lf
+*.cff text eol=lf
